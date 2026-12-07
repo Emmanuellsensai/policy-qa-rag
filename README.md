@@ -24,6 +24,9 @@ curl -X POST http://localhost:8000/ask -H "Content-Type: application/json" \
      -d '{"question": "How much paternity leave do I get?"}'
 ```
 
+Or open http://localhost:8000/docs to try `/health` and `/ask` in the browser (the interactive page FastAPI generates
+from the code: open an endpoint, click "Try it out", then "Execute").
+
 - Tests (no key or network needed): `pytest -q`
 - Evaluation (service must be running): `python eval/run_eval.py` writes `results.csv`
 
