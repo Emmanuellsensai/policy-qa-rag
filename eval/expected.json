@@ -1,0 +1,18 @@
+{
+  "_note": "Reference answers written by hand from the policy files. key_facts: every string must appear in the answer (case and spacing ignored; each item may list alternatives with |). docs: documents that must be cited.",
+  "1":  {"answerable": true, "key_facts": ["20"], "docs": ["01_annual_leave_policy#3"]},
+  "2":  {"answerable": true, "key_facts": ["5", "31 march"], "docs": ["01_annual_leave_policy#5"]},
+  "3":  {"answerable": true, "key_facts": ["2|two"], "docs": ["02_sick_leave_policy#3"]},
+  "4":  {"answerable": true, "key_facts": ["tuesday", "thursday"], "docs": ["03_remote_and_hybrid_work_policy#1"]},
+  "5":  {"answerable": true, "key_facts": ["21"], "docs": ["04_business_travel_policy#2"]},
+  "6":  {"answerable": true, "key_facts": ["30"], "docs": ["05_expense_reimbursement_policy#2"]},
+  "7":  {"answerable": true, "key_facts": ["24 hours", "police"], "docs": ["06_it_equipment_and_security_policy#2"]},
+  "8":  {"answerable": true, "key_facts": ["400,000|400000|400k"], "docs": ["07_learning_and_development_policy#1"]},
+  "9":  {"answerable": true, "key_facts": ["10", "3 months|three months"], "docs": ["08_parental_leave_policy#2"]},
+  "10": {"answerable": true, "key_facts": ["15,000|15000", "5 working days|five working days", "compliance"], "docs": ["09_code_of_conduct_gifts_policy#2"]},
+  "11": {"answerable": true, "key_facts": ["80,000|80000", "50,000|50000", "finance"], "docs": ["04_business_travel_policy#4", "05_expense_reimbursement_policy#3"]},
+  "12": {"answerable": true, "key_facts": ["150,000|150000|150k", "50%|50 percent|half"], "docs": ["07_learning_and_development_policy#4", "01_annual_leave_policy#6"]},
+  "13": {"answerable": false},
+  "14": {"answerable": false},
+  "15": {"answerable": false}
+}
